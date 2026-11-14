@@ -10,13 +10,14 @@
 # afrocat <afrocat@users.noreply.translations.metabrainz.org>, 2025.
 # deusdagon <mendez.jorge1988@gmail.com>, 2025.
 # Dino RTX <rtxdino36@gmail.com>, 2025.
+# Hitsuji777 <quimera-morena6z@icloud.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-10-08 12:25+0200\n"
-"PO-Revision-Date: 2026-04-24 08:31+0000\n"
-"Last-Translator: Philipp Wolfer <ph.wolfer@gmail.com>\n"
+"PO-Revision-Date: 2026-11-14 18:13+0000\n"
+"Last-Translator: Hitsuji777 <quimera-morena6z@icloud.com>\n"
 "Language-Team: Spanish <https://translations.metabrainz.org/projects/picard/"
 "website/es/>\n"
 "Language: es\n"
@@ -24,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.11.2\n"
 "Generated-By: Babel 2.16.0\n"
 
 #: website/frontend/templates/base.html:7
@@ -64,7 +65,6 @@ msgstr "Complementos"
 
 #: website/frontend/templates/base.html:54
 #: website/frontend/templates/quick-start.html:3
-#, fuzzy
 msgid "Quick Start"
 msgstr "Inicio rápido"
 
@@ -80,7 +80,7 @@ msgstr "Idioma"
 
 #: website/frontend/templates/base.html:68
 msgid "Help with translation"
-msgstr ""
+msgstr "Ayuda con la traducción"
 
 #: website/frontend/templates/base.html:99
 msgid ""
@@ -130,7 +130,6 @@ msgid "Contribute Here"
 msgstr "Contribuya aquí"
 
 #: website/frontend/templates/base.html:142
-#, fuzzy
 msgid "Bug Tracker"
 msgstr "Rastreador de errores"
 
@@ -456,7 +455,6 @@ msgstr ""
 "Picard puede encontrar y descargar la carátula correcta para sus álbumes."
 
 #: website/frontend/templates/index.html:119
-#, fuzzy
 msgid "Scripting"
 msgstr "Escritura de scripts"
 
@@ -513,7 +511,7 @@ msgstr ""
 #: website/frontend/templates/plugins.html:37
 #, python-format
 msgid "API v%(version)s (Picard %(version)s.x)"
-msgstr ""
+msgstr "API v%(version)s (Picard %(version)s.x)"
 
 #: website/frontend/templates/plugins.html:56
 msgid "Name"
