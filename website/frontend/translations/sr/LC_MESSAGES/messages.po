@@ -8,9 +8,10 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-10-08 12:25+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-14 10:13+0000\n"
+"Last-Translator: eevan <ivan.pesic@gmail.com>\n"
+"Language-Team: Serbian <https://translations.metabrainz.org/projects/picard/"
+"website/sr/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -18,18 +19,21 @@ msgstr ""
 "Language: sr\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: website/frontend/templates/base.html:7
 msgid ""
 "Official website for MusicBrainz Picard, a cross-platform music tagger "
 "written in Python."
 msgstr ""
+"Званичан веб сајт за MusicBrainz Picard, музички означавач написан на језику "
+"Python, доступан на разним платформама."
 
 #: website/frontend/templates/base.html:11
 #: website/frontend/templates/base.html:47
 #: website/frontend/templates/index.html:8
 msgid "MusicBrainz Picard"
-msgstr ""
+msgstr "MusicBrainz Picard"
 
 #: website/frontend/templates/base.html:21
 #: website/frontend/templates/index.html:11
@@ -37,38 +41,40 @@ msgid ""
 "Picard is a cross-platform music tagger powered by the MusicBrainz "
 "database."
 msgstr ""
+"Picard је апликација за означавање музике коју покреће MusicBrainz база "
+"података и која је доступна на разним платформама."
 
 #: website/frontend/templates/base.html:42
 msgid "Toggle navigation"
-msgstr ""
+msgstr "Укљ./искљ. навигацију"
 
 #: website/frontend/templates/base.html:52
 #: website/frontend/templates/downloads.html:3
 msgid "Downloads"
-msgstr ""
+msgstr "Преузимања"
 
 #: website/frontend/templates/base.html:53
 msgid "Plugins"
-msgstr ""
+msgstr "Додаци"
 
 #: website/frontend/templates/base.html:54
 #: website/frontend/templates/quick-start.html:3
 msgid "Quick Start"
-msgstr ""
+msgstr "Брзи почетак"
 
 #: website/frontend/templates/base.html:55
 #: website/frontend/templates/base.html:117
 #: website/frontend/templates/docs/base.html:3
 msgid "Documentation"
-msgstr ""
+msgstr "Документација"
 
 #: website/frontend/templates/base.html:61
 msgid "Language"
-msgstr ""
+msgstr "Језик"
 
 #: website/frontend/templates/base.html:68
 msgid "Help with translation"
-msgstr ""
+msgstr "Помоћ за превођење"
 
 #: website/frontend/templates/base.html:99
 msgid ""
@@ -78,100 +84,107 @@ msgid ""
 "Picard supports a wide range of audio formats and can also lookup an "
 "entire CD for you."
 msgstr ""
+"Picard вам помаже да своју музичку колекцију организујете тако што ћете "
+"променити имена музичким фајловима и сортирати их у структуру фолдера, тачно "
+"онако како желите. Доступни су разни додаци, а чак можете да напишете и "
+"сопствени. Picard подржава широк спектар аудио формата, а може за вас да "
+"претражи и комплетан CD."
 
 #: website/frontend/templates/base.html:103
 #, python-brace-format
 msgid "Chat with us: {url|Matrix, IRC, Discord}"
-msgstr ""
+msgstr "Четујте са нама: {url|Matrix, IRC, Discord}"
 
 #: website/frontend/templates/base.html:109
 msgid "Useful Links"
-msgstr ""
+msgstr "Корисни линкови"
 
 #: website/frontend/templates/base.html:113
 msgid "Donate"
-msgstr ""
+msgstr "Донирајте"
 
 #: website/frontend/templates/base.html:121
 msgid "Community"
-msgstr ""
+msgstr "Заједница"
 
 #: website/frontend/templates/base.html:125
 msgid "Blog"
-msgstr ""
+msgstr "Блог"
 
 #: website/frontend/templates/base.html:129
 msgid "Shop"
-msgstr ""
+msgstr "Продавница"
 
 #: website/frontend/templates/base.html:133
 msgid "MetaBrainz"
-msgstr ""
+msgstr "MetaBrainz"
 
 #: website/frontend/templates/base.html:138
 msgid "Contribute Here"
-msgstr ""
+msgstr "Дајте допринос овде"
 
 #: website/frontend/templates/base.html:142
 msgid "Bug Tracker"
-msgstr ""
+msgstr "Пратилац багова"
 
 #: website/frontend/templates/base.html:147
 msgid "Fellow Projects"
-msgstr ""
+msgstr "Братски пројекти"
 
 #: website/frontend/templates/base.html:175
 #, python-brace-format
 msgid "OSS Geek? {url|Contribute Here}"
-msgstr ""
+msgstr "OSS гик? {url|Дајте допринос овде}"
 
 #: website/frontend/templates/base.html:184
 #, python-brace-format
 msgid "Brought to you by {metabrainz}"
-msgstr ""
+msgstr "Омогућио вам је {metabrainz}"
 
 #: website/frontend/templates/base.html:189
 #, python-brace-format
 msgid "Found an Issue? {url|Report Here}"
-msgstr ""
+msgstr "Пронашли сте проблем? {url|Пријавите га овде}"
 
 #: website/frontend/templates/changelog.html:3
 #: website/frontend/templates/index.html:22
 msgid "What’s New"
-msgstr ""
+msgstr "Шта је ново"
 
 #: website/frontend/templates/downloads.html:7
 msgid ""
 "Picard is available for all major platforms. Just download and start the "
 "installer. It's that easy."
 msgstr ""
+"Picard је доступан на свим главним платформама. Просто преузмите и покрените "
+"инсталациони пакет. И то је то."
 
 #: website/frontend/templates/downloads.html:10
 #, python-brace-format
 msgid "Learn about the new features in Picard {version}"
-msgstr ""
+msgstr "Сазнајте о новим функционалностима у Picard {version}"
 
 #: website/frontend/templates/downloads.html:16
 msgid "Picard for <strong>Windows</strong>"
-msgstr ""
+msgstr "Picard за <strong>Windows</strong>"
 
 #: website/frontend/templates/downloads.html:23
 #: website/frontend/templates/downloads.html:123
 #: website/frontend/templates/downloads.html:364
 msgid "Picard Version"
-msgstr ""
+msgstr "Picard верзија"
 
 #: website/frontend/templates/downloads.html:24
 #: website/frontend/templates/downloads.html:124
 #: website/frontend/templates/downloads.html:365
 msgid "MD5 Hash"
-msgstr ""
+msgstr "MD5 хеш"
 
 #: website/frontend/templates/downloads.html:25
 #: website/frontend/templates/downloads.html:125
 #: website/frontend/templates/downloads.html:366
 msgid "Size"
-msgstr ""
+msgstr "Величина"
 
 #: website/frontend/templates/downloads.html:26
 #: website/frontend/templates/downloads.html:126
@@ -179,12 +192,12 @@ msgstr ""
 #: website/frontend/templates/downloads.html:324
 #: website/frontend/templates/downloads.html:367
 msgid "Link"
-msgstr ""
+msgstr "Линк"
 
 #: website/frontend/templates/downloads.html:31
 #: website/frontend/templates/downloads.html:66
 msgid "64-bit installer"
-msgstr ""
+msgstr "64-битни инсталер"
 
 #: website/frontend/templates/downloads.html:36
 #: website/frontend/templates/downloads.html:46
@@ -208,128 +221,130 @@ msgstr ""
 #: website/frontend/templates/downloads.html:441
 #: website/frontend/templates/plugins.html:83
 msgid "Download"
-msgstr ""
+msgstr "Преузмите"
 
 #: website/frontend/templates/downloads.html:41
 #: website/frontend/templates/downloads.html:76
 msgid "64-bit portable"
-msgstr ""
+msgstr "64-битни преносни"
 
 #: website/frontend/templates/downloads.html:52
 #: website/frontend/templates/downloads.html:55
 msgid "Windows 10&thinsp;/&thinsp;11 app"
-msgstr ""
+msgstr "Windows 10&thinsp;/&thinsp;11 апл."
 
 #: website/frontend/templates/downloads.html:60
 msgid "Microsoft Store"
-msgstr ""
+msgstr "Microsoft Store"
 
 #: website/frontend/templates/downloads.html:88
 msgid "pre-release, 64-bit installer"
-msgstr ""
+msgstr "предиздање, 64-битни инсталер"
 
 #: website/frontend/templates/downloads.html:98
 msgid "pre-release, 64-bit portable"
-msgstr ""
+msgstr "предиздање, 64-битни преносни"
 
 #: website/frontend/templates/downloads.html:116
 msgid "Picard for <strong>macOS</strong>"
-msgstr ""
+msgstr "Picard за <strong>macOS</strong>"
 
 #: website/frontend/templates/downloads.html:132
 msgid "macOS 13.0+ (arm64)"
-msgstr ""
+msgstr "macOS 13.0+ (arm64)"
 
 #: website/frontend/templates/downloads.html:144
 msgid "macOS 13.0+ (x86_64)"
-msgstr ""
+msgstr "macOS 13.0+ (x86_64)"
 
 #: website/frontend/templates/downloads.html:156
 msgid "macOS 10.14+ (x86_64)"
-msgstr ""
+msgstr "macOS 10.14+ (x86_64)"
 
 #: website/frontend/templates/downloads.html:168
 msgid "macOS 10.12+ (x86_64)"
-msgstr ""
+msgstr "macOS 10.12+ (x86_64)"
 
 #: website/frontend/templates/downloads.html:181
 msgid "pre-release, macOS 13.0+ (arm64)"
-msgstr ""
+msgstr "предиздање, macOS 13.0+ (arm64)"
 
 #: website/frontend/templates/downloads.html:193
 msgid "pre-release, macOS 13.0+ (x86_64)"
-msgstr ""
+msgstr "предиздање, macOS 13.0+ (x86_64)"
 
 #: website/frontend/templates/downloads.html:205
 msgid "pre-release, macOS 10.14+ (x86_64)"
-msgstr ""
+msgstr "предиздање, macOS 10.14+ (x86_64)"
 
 #: website/frontend/templates/downloads.html:217
 msgid "pre-release, macOS 10.12+ (x86_64)"
-msgstr ""
+msgstr "предиздање, macOS 10.12+ (x86_64)"
 
 #: website/frontend/templates/downloads.html:236
 msgid "Picard for <strong>Linux</strong>"
-msgstr ""
+msgstr "Picard за <strong>Linux</strong>"
 
 #: website/frontend/templates/downloads.html:243
 msgid "Distribution"
-msgstr ""
+msgstr "Дистрибуција"
 
 #: website/frontend/templates/downloads.html:249
 #: website/frontend/templates/downloads.html:257
 msgid "All distributions"
-msgstr ""
+msgstr "Све дистрибуције"
 
 #: website/frontend/templates/downloads.html:251
 #: website/frontend/templates/downloads.html:259
 msgid "Instructions"
-msgstr ""
+msgstr "Упутства"
 
 #: website/frontend/templates/downloads.html:283
 #: website/frontend/templates/downloads.html:296
 msgid "latest package"
-msgstr ""
+msgstr "најновији пакет"
 
 #: website/frontend/templates/downloads.html:284
 msgid "read the FAQ"
-msgstr ""
+msgstr "прочитајте ЧПП"
 
 #: website/frontend/templates/downloads.html:309
 msgid ""
 "In addition Picard is also available in the official repositories of most"
 " Linux distributions."
 msgstr ""
+"Уз то, Picard је такође доступан и у званичним репозиторијумима већине Linux "
+"дистрибуција."
 
 #: website/frontend/templates/downloads.html:316
 msgid "Picard for <strong>other operating systems</strong>"
-msgstr ""
+msgstr "Picard за <strong>остале оперативне системе</strong>"
 
 #: website/frontend/templates/downloads.html:323
 msgid "Operating system"
-msgstr ""
+msgstr "Оперативни систем"
 
 #: website/frontend/templates/downloads.html:357
 msgid "Picard <strong>Source Code</strong>"
-msgstr ""
+msgstr "Picard <strong>Изворни кôд</strong>"
 
 #: website/frontend/templates/downloads.html:373
 #: website/frontend/templates/downloads.html:398
 msgid "tar"
-msgstr ""
+msgstr "tar"
 
 #: website/frontend/templates/downloads.html:385
 #: website/frontend/templates/downloads.html:410
 msgid "zip"
-msgstr ""
+msgstr "zip"
 
 #: website/frontend/templates/downloads.html:424
 msgid "pre-release, tar"
-msgstr ""
+msgstr "предиздање, tar"
 
 #: website/frontend/templates/downloads.html:436
 msgid "pre-release, zip"
-msgstr ""
+msgstr "предиздање, zip"
 
 #: website/frontend/templates/downloads.html:456
 #, python-brace-format
@@ -338,6 +353,9 @@ msgid ""
 "See {urldev|Development} on how you can start contributing to the Picard "
 "source code."
 msgstr ""
+"Најновији Picard изворни кôд такође можете да погледате и на "
+"{urlgithub|Github-у}. Прочитајте {urldev|Development} у вези са начином на "
+"који можете дати свој допринос Picard изворном кôду."
 
 #: website/frontend/templates/downloads.html:463
 #, python-brace-format
@@ -345,32 +363,36 @@ msgid ""
 "This page lists the most recent downloads. If you're looking for older "
 "versions of Picard, {url|browse our FTP server}."
 msgstr ""
+"Ова страница приказује најсвежија преузимања. Ако тражите старије Picard "
+"верзије, {url|погледајте наш FTP сервер}."
 
 #: website/frontend/templates/index.html:16
 msgid "Download Picard"
-msgstr ""
+msgstr "Преузмите Picard"
 
 #: website/frontend/templates/index.html:25
 msgid "Other Downloads"
-msgstr ""
+msgstr "Остала преузимања"
 
 #: website/frontend/templates/index.html:30
 msgid "Screenshot"
-msgstr ""
+msgstr "Снимак екрана"
 
 #: website/frontend/templates/index.html:41
 msgid "Multiple Formats"
-msgstr ""
+msgstr "Разни формати"
 
 #: website/frontend/templates/index.html:42
 msgid ""
 "Picard supports all popular music formats, including MP3, FLAC, OGG, M4A,"
 " WMA, WAV, and more."
 msgstr ""
+"Picard подржава све популарне музичке формате, укључујући MP3, FLAC, OGG, "
+"M4A, WMA, WAV и многе друге."
 
 #: website/frontend/templates/index.html:49
 msgid "Comprehensive Database"
-msgstr ""
+msgstr "Свеобухватна база података"
 
 #: website/frontend/templates/index.html:58
 #, python-brace-format
@@ -378,10 +400,13 @@ msgid ""
 "Picard uses the open and community-maintained {url|MusicBrainz} database "
 "to provide accurate information about millions of music releases."
 msgstr ""
+"За добијање прецизних информација у вези са милионима музичких издања, "
+"Picard користи {url|MusicBrainz} базу података, отворену базу података коју "
+"одржава заједница."
 
 #: website/frontend/templates/index.html:66
 msgid "AcoustID"
-msgstr ""
+msgstr "AcoustID"
 
 #: website/frontend/templates/index.html:75
 #, python-brace-format
@@ -389,18 +414,20 @@ msgid ""
 "Picard uses {url|AcoustID} audio fingerprints, allowing files to be "
 "identified by the actual music, even if they have no metadata."
 msgstr ""
+"Picard користи {url|AcoustID} аудио отиске, чиме се омогућава да се фајлови "
+"идентификују помоћу музике у њима, чак и ако немају метаподатке."
 
 #: website/frontend/templates/index.html:85
 msgid "CD Lookups"
-msgstr ""
+msgstr "CD претраге"
 
 #: website/frontend/templates/index.html:86
 msgid "Picard can lookup entire music CDs with a click."
-msgstr ""
+msgstr "Picard може да претражи комплетне музичке CD једним кликом."
 
 #: website/frontend/templates/index.html:93
 msgid "Open Source"
-msgstr ""
+msgstr "Отворени кôд"
 
 #: website/frontend/templates/index.html:100
 #, python-brace-format
@@ -409,18 +436,21 @@ msgid ""
 "{urlgithub|GitHub} where it’s\n"
 "                actively developed by some awesome developers."
 msgstr ""
+"Picard је лиценциран под {urlgpl|GPL 2.0 или касниом}, и хостује се на "
+"{urlgithub|GitHub} где\n"
+"                га активно развијају неки феноменални програмери."
 
 #: website/frontend/templates/index.html:109
 msgid "Cover Art"
-msgstr ""
+msgstr "Омот"
 
 #: website/frontend/templates/index.html:110
 msgid "Picard can find and download the correct cover art for your albums."
-msgstr ""
+msgstr "Picard може да пронађе и преузме исправне слике омота за ваше албуме."
 
 #: website/frontend/templates/index.html:119
 msgid "Scripting"
-msgstr ""
+msgstr "Скриптовање"
 
 #: website/frontend/templates/index.html:120
 msgid ""
@@ -428,10 +458,13 @@ msgid ""
 "specify how your music files will be named and how the tags will look "
 "like."
 msgstr ""
+"Флексибилан језик за скриптовање који се лако учи вам омогућава да прецизно "
+"наведете како желите да се ваши музички фајлови именују и како желите да "
+"изгледају ознаке."
 
 #: website/frontend/templates/index.html:127
 msgid "Plugin Support"
-msgstr ""
+msgstr "Подршка за додатке"
 
 #: website/frontend/templates/index.html:129
 #, python-brace-format
@@ -440,94 +473,101 @@ msgid ""
 "{url|available plugins} or write\n"
 "                your own."
 msgstr ""
+"Ако вам је потребна одређена функционалност, можете изабрати неки од "
+"{url|доступних додатака},\n"
+"                или можете да напишете сопствени."
 
 #: website/frontend/templates/index.html:148
 #, python-brace-format
 msgid "v{version} for Windows (64-bit)"
-msgstr ""
+msgstr "в{version} за Windows (64-бита)"
 
 #: website/frontend/templates/index.html:153
 #, python-brace-format
 msgid "v{version} for Linux Distributions"
-msgstr ""
+msgstr "в{version} за Linux дистрибуције"
 
 #: website/frontend/templates/index.html:158
 #, python-brace-format
 msgid "v{version} for macOS 13.0+"
-msgstr ""
+msgstr "в{version} за macOS 13.0+"
 
 #: website/frontend/templates/plugins.html:24
 msgid "Available Plugins"
-msgstr ""
+msgstr "Доступни додаци"
 
 #: website/frontend/templates/plugins.html:31
 msgid ""
 "This is a list of plugins that are currently available for use with "
 "Picard."
 msgstr ""
+"Ово је листа додатака који тренутно могу да се користе са програмом Picard."
 
 #: website/frontend/templates/plugins.html:37
 #, python-format
 msgid "API v%(version)s (Picard %(version)s.x)"
-msgstr ""
+msgstr "API в%(version)s (Picard %(version)s.x)"
 
 #: website/frontend/templates/plugins.html:56
 msgid "Name"
-msgstr ""
+msgstr "Назив"
 
 #: website/frontend/templates/plugins.html:58
 msgid "Version"
-msgstr ""
+msgstr "Верзија"
 
 #: website/frontend/templates/plugins.html:60
 msgid "Description"
-msgstr ""
+msgstr "Опис"
 
 #: website/frontend/templates/plugins.html:61
 msgid "Author(s)"
-msgstr ""
+msgstr "Аутор(и)"
 
 #: website/frontend/templates/plugins.html:62
 #: website/frontend/templates/plugins.html:78
 msgid "Repository"
-msgstr ""
+msgstr "Репозиторијум"
 
 #: website/frontend/templates/plugins.html:77
 msgid "Open repository in a new tab"
-msgstr ""
+msgstr "Отвори репозиторијум у новој картици"
 
 #: website/frontend/templates/plugins.html:95
 #, python-brace-format
 msgid "This table is generated from the data of our plugin {urlrepo|registry}."
 msgstr ""
+"Ова табела је генерисана из података у нашем {urlrepo|регистру} додатака."
 
 #: website/frontend/templates/plugins.html:97
 #, python-brace-format
 msgid "This table is generated from the data of our plugin {urlrepo|repository}."
 msgstr ""
+"Ова табела је генерисана из података у нашем {urlrepo|репозиторијуму} "
+"додатака."
 
 #: website/frontend/templates/docs/development.html:3
 msgid "Developing"
-msgstr ""
+msgstr "Развој"
 
 #: website/frontend/templates/docs/development.html:25
 msgid "Troubleshooting"
-msgstr ""
+msgstr "Решавање проблема"
 
 #: website/frontend/templates/errors/404.html:3
 msgid "404 Not Found"
-msgstr ""
+msgstr "404 није пронађено"
 
 #: website/frontend/templates/errors/404.html:6
 msgid ""
 "You don't have to worry, someone is working on fixing things as you're "
 "reading this."
-msgstr ""
+msgstr "Не брините се, неко се бави поправком док читате ово."
 
 #: website/frontend/templates/errors/503.html:3
 msgid "503 Service Unavailable"
-msgstr ""
+msgstr "503 сервис није доступан"
 
 #: website/frontend/templates/errors/503.html:6
 msgid "Service temporarily unavailable. Please try again later."
-msgstr ""
+msgstr "Сервис тренутно није доступан. Молимо вас да поново покушате касније."
